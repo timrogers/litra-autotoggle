@@ -736,9 +736,9 @@ checksum = "92daf443525c4cce67b150400bc2316076100ce0b3686209eb8cf3c31612e6f0"
 
 [[package]]
 name = "litra"
-version = "3.4.0"
+version = "3.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "02f060a68c29b178f07ce392b5f5bcccd6c8791988862c29d0b77c3f22ebd360"
+checksum = "a498d3297016b743257063f3545cac09b67947a9c366306f6012cf3fb79423fc"
 dependencies = [
  "hidapi",
  "serde",

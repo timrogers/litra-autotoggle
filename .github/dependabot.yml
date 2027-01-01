@@ -1,4 +1,5 @@
 version: 2
+# Check both GitHub Actions and Cargo dependencies weekly.
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
